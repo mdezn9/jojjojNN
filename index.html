@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sooooiu Page</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      font-family: 'Arial', sans-serif;
+      color: white;
+      flex-direction: column;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background-color: #ff4081;
+      color: white;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      background-color: #e73370;
+    }
+
+    #message {
+      margin-top: 20px;
+      font-size: 2rem;
+      text-align: center;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="okButton">OK</button>
+  <div id="message"></div>
+
+  <script>
+    const button = document.getElementById('okButton');
+    const message = document.getElementById('message');
+
+    button.addEventListener('click', () => {
+      message.textContent = 'soooooiu';
+      message.style.opacity = 1;
+
+      // Optional: fade out after 1 second
+      setTimeout(() => {
+        message.style.opacity = 0;
+      }, 1000);
+    });
+  </script>
+
+</body>
+</html>
